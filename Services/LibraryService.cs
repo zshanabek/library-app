@@ -39,6 +39,10 @@ class LibraryService
         foreach (var user in users)
         {
             Console.WriteLine($"{user.Id} - {user.FirstName} {user.LastName}");
+            foreach (var book in user.BorrowedBooks)
+            {
+                Console.WriteLine($"\t{book.Id} - {book.Title} by {book.Author}");
+            }
         }
     }
 
